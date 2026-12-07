@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Collagène Rejuva | Aperçu mise en page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600&family=Josefin+Sans:wght@400;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Outfit,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1a1a1a;background:#fff}
+h1,h2,h3,h4,p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+.serif{font-family:Cormorant,Georgia,serif}
+.ph{background:repeating-linear-gradient(45deg,#e9e5df,#e9e5df 14px,#e2ddd6 14px,#e2ddd6 28px);display:flex;align-items:center;justify-content:center;text-align:center;color:#7a7268;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:10px;position:relative;overflow:hidden}
+.ph.dark{background:repeating-linear-gradient(45deg,#4a362c,#4a362c 14px,#43322a 14px,#43322a 28px);color:#d9c9bd}
+/* announcement */
+.announce{background:#2b1b16;color:#fff;font-size:12px;text-align:center;height:36px;display:flex;align-items:center;justify-content:space-between;padding:0 18vw}
+.announce button{background:none;border:0;color:#fff;font-size:16px;padding:4px 8px}
+/* header */
+.hdr{position:absolute;left:0;right:0;top:36px;z-index:20;height:90px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;pointer-events:none}
+.hdr>*{pointer-events:auto}
+.hdr nav{display:flex;gap:24px;font-size:13px;color:#2b2320;flex:1}
+.logo{text-align:center;font-family:Cormorant,serif;font-size:34px;line-height:.9;letter-spacing:.02em;color:#111}
+.logo small{display:block;font-size:11px;letter-spacing:.04em}
+.hdr .right{flex:1;display:flex;justify-content:flex-end;align-items:center;gap:20px;font-size:13px}
+.hdr .right i{font-style:normal;font-size:18px}
+/* main */
+.product{display:grid;grid-template-columns:57.4% 42.6%;position:relative}
+.gallery{display:grid;grid-template-columns:1fr 1fr}
+.gallery .g{aspect-ratio:1/1.18;cursor:zoom-in}
+.gallery .g.main{grid-column:1/-1;aspect-ratio:1/1.18}
+.gallery .g .zoom{position:absolute;right:14px;bottom:14px;font-size:22px;color:#222;line-height:1}
+.info{padding:100px 40px 40px 36px}
+.info-in{position:sticky;top:20px}
+.vendor{font-size:12px;color:#6b6358;margin-bottom:14px}
+.info h1{font-family:Cormorant,serif;font-weight:400;font-size:clamp(38px,4.4vw,66px);line-height:1.3;letter-spacing:-.005em;margin-bottom:26px}
+.lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin:22px 0 10px;font-weight:500}
+.plan{border:1px solid #d8d4cd;border-radius:10px;padding:14px 18px;margin-bottom:12px;cursor:pointer;position:relative;background:#fff}
+.plan.sel{border-color:#8a8378;background:#f7f5f0;box-shadow:0 0 0 1px #8a8378 inset}
+.plan .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.plan .nm{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500}
+.radio{width:16px;height:16px;border-radius:50%;border:1px solid #333;display:inline-block;flex:none;position:relative}
+.plan.sel .radio::after{content:"";position:absolute;inset:3px;background:#222;border-radius:50%}
+.pill{display:inline-block;background:#f4d9d6;color:#9b3b32;font-size:12px;padding:2px 12px;border-radius:12px;margin:8px 0 0 28px}
+.price{text-align:right}.price s{color:#8a8378;font-size:12px;margin-right:8px}.price b{font-size:19px;font-weight:500}.price small{display:block;color:#6b6358;font-size:12px;margin-top:2px}
+.badge{position:absolute;top:-12px;left:12px;background:#7d2b2b;color:#fff;font-size:11px;letter-spacing:.08em;padding:3px 10px;border-radius:4px;text-transform:uppercase}
+.checks{list-style:none;padding:0;margin:16px 0 14px 28px;font-size:14px}
+.checks li{margin:6px 0}.checks li::before{content:"✓";font-weight:600;margin-right:12px}
+.gift{border:1px solid #b9b1a6;border-radius:8px;background:#fff;margin:6px 0 4px}
+.gift>button{width:100%;border:0;background:none;display:flex;align-items:center;gap:14px;padding:8px 14px 8px 8px;text-align:left}
+.gift .ph{width:48px;height:56px;border-radius:4px;flex:none;font-size:8px;padding:2px}
+.gift .gt b{display:block;font-weight:500;font-size:14px}.gift .gt span{color:#9b3b32;font-size:13px}
+.gift .pl{margin-left:auto;font-size:20px}
+.gift .gd{display:none;padding:0 14px 12px 70px;font-size:13px;color:#4c4540}.gift.open .gd{display:block}
+.desc{margin-top:26px;font-size:14.5px}.desc p{margin-bottom:18px}.desc p:first-child{font-weight:600}
+.vids{display:flex;gap:10px;overflow:hidden;margin:6px 0 10px}
+.vids .ph{width:76px;height:136px;border-radius:14px;flex:none;font-size:9px}
+.arrows{display:flex;justify-content:center;gap:8px;margin-bottom:14px}
+.arrows button{width:26px;height:26px;border-radius:50%;border:0;background:#e8e6e2;font-size:12px}.arrows button+button{background:#222;color:#fff}
+.benefits{border-top:1px solid #222;border-radius:12px 12px 0 0;margin-top:16px;padding-top:16px}
+.benefits .t{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px;font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;border-bottom:1px solid #222;padding-bottom:16px}
+.stats div{border-top:1px solid #aaa;padding-top:8px}
+.stats b{display:block;font-family:Cormorant,serif;font-weight:400;font-size:34px;line-height:1}
+.stats span{font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.buy{display:flex;gap:12px;margin:20px 0}
+.qty{display:flex;align-items:center;border:1px solid #222;border-radius:30px;height:44px;padding:0 4px}
+.qty button{border:0;background:none;width:30px;font-size:16px}.qty span{width:26px;text-align:center;font-size:13px}
+.atc{flex:1;border:0;background:#111;color:#fff;border-radius:30px;height:44px;font-size:14px;cursor:pointer}
+.guar{background:#f7f3ee;border:1px solid #e6dfd6;border-radius:10px;padding:14px 16px;display:flex;gap:14px;font-size:14px}
+.guar svg{flex:none}.guar b{font-weight:600;display:block;margin-bottom:2px}.guar p{color:#4c4540}
+.acc{border-top:1px solid #ddd}.acc:last-of-type{border-bottom:1px solid #ddd}
+.acc>button{width:100%;background:none;border:0;display:flex;justify-content:space-between;align-items:center;padding:16px 0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
+.acc>button::after{content:"⌄";font-size:16px;transition:transform .2s}
+.acc.open>button::after{transform:rotate(180deg)}
+.acc .body{max-height:0;overflow:hidden;transition:max-height .3s;font-size:13.5px;color:#3d3833}
+.acc.open .body{max-height:900px}.acc .body div{padding:0 0 16px}
+.acc h4{font-size:13px;margin:8px 0 4px;font-weight:600}
+.badges{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:26px 0}
+.badges .ph{aspect-ratio:1/1;font-size:7px;padding:2px;border-radius:4px}
+.might{font-size:13px;margin:26px 0 10px}
+.cards{display:flex;gap:14px}.cards>div{width:152px;text-align:center;font-size:12px}
+.cards .ph{height:176px;margin-bottom:6px}.cards u{display:block;margin-top:4px}
+.insta{width:36px;height:36px;border-radius:50%;background:#f1efeb;display:flex;align-items:center;justify-content:center;margin-top:22px;font-size:16px}
+/* fixed bg */
+.fixed{min-height:700px;background:linear-gradient(135deg,#6b4a3a,#3b2a22 55%,#a47a62);position:relative;color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:30px 24px 60px}
+.fixed .big{font-family:Cormorant,serif;font-size:clamp(40px,6vw,88px);line-height:1.3;max-width:900px;font-weight:400}
+.fixed .big span{display:block}
+.fixed .lab{position:absolute;top:10px;right:14px;font-size:11px;letter-spacing:.1em;opacity:.6;text-transform:uppercase}
+.fgrid{display:grid;grid-template-columns:auto auto;gap:28px 48px;justify-content:center;margin-top:110px}
+.fgrid .h6{grid-column:1/-1;font-family:"Josefin Sans";font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.fgrid div:not(.h6){border-top:1px solid #fff;padding-top:12px;width:205px;font-family:"Josefin Sans";font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.fgrid b{display:block;font-family:Cormorant,serif;font-weight:400;font-size:clamp(40px,6vw,88px);line-height:1.5;letter-spacing:0;text-transform:none}
+/* ingredients */
+.sec{padding:60px 40px;text-align:center}
+.sec h2{font-family:Cormorant,serif;font-weight:400;font-size:38px;line-height:1.25}
+.sec .sub{font-size:13.5px;max-width:420px;margin:14px auto 0;line-height:1.6}
+.ing{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:1280px;margin:46px auto 0;text-align:left}
+.ing .c{background:#f8f6f1;border-radius:8px;min-height:150px;padding:20px 22px;position:relative;overflow:hidden;cursor:pointer;border:0;text-align:left;display:block}
+.ing .c h3{font-family:Cormorant,serif;font-weight:400;font-size:22px;line-height:1.2;max-width:60%}
+.ing .c small{display:block;font-size:12px;letter-spacing:.06em;margin-top:6px;text-transform:uppercase}
+.ing .c .ph{position:absolute;right:0;top:0;bottom:0;width:40%;border-radius:0;background:none;color:#a39a8c;font-size:10px}
+.ing .c .plus{position:absolute;right:12px;bottom:12px;width:18px;height:18px;border-radius:50%;background:#9a9a9a;color:#fff;font-size:13px;line-height:18px;text-align:center}
+.ing .c.extra{display:none}.ing.all .c.extra{display:block}
+.seeall{display:block;margin:22px auto 0;max-width:1280px;border:0;border-top:1px solid #e4e0d8;background:none;width:100%;padding:16px;font-size:13px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.modal .box{background:#fff;max-width:520px;width:100%;border-radius:10px;padding:34px;position:relative;text-align:left;max-height:90vh;overflow:auto}
+.modal .x{position:absolute;right:14px;top:10px;border:0;background:none;font-size:26px}
+.modal h3{font-family:Cormorant,serif;font-weight:400;font-size:28px;margin-bottom:10px}
+.modal h4{font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:18px 0 6px}
+.modal ul{margin:0;padding-left:18px}
+.modal .ph{height:300px}
+/* before after */
+.ba h2{font-size:34px}
+.thumbs{display:flex;align-items:center;justify-content:center;gap:14px;margin:30px 0}
+.thumbs>button{width:36px;height:36px;border-radius:50%;border:1px solid #333;background:#fff}
+.thumbs .t{width:46px;height:46px;border-radius:50%;border:2px solid transparent;padding:0;background:#c9bfb2;opacity:.6}
+.thumbs .t.on{border-color:#222;opacity:1}
+.bacard{display:grid;grid-template-columns:1fr 1fr 1fr;max-width:1040px;margin:0 auto;background:#f8f6f1;text-align:left}
+.bacard .ph{height:360px;grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;padding:0}
+.bacard .ph div{display:flex;align-items:center;justify-content:center;position:relative}
+.bacard .ph div:first-child{background:#cfc7bb}.bacard .ph div span{position:absolute;left:8px;bottom:8px;background:#fff;color:#222;font-size:9px;padding:2px 6px}
+.bacard .tx{padding:28px 24px;font-family:Outfit;font-size:18px;line-height:1.4;display:flex;flex-direction:column;justify-content:space-between}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tags span{background:#e8e4dd;font-size:9px;padding:4px 7px;letter-spacing:.04em}
+/* carousels */
+.rt h2{font-size:32px}
+.car{display:flex;gap:12px;overflow:hidden;margin:46px 0 0;justify-content:center;position:relative}
+.car .q{width:300px;height:284px;background:#f8f6f1;border-radius:8px;padding:28px 18px;text-align:left;font-size:14px;flex:none;display:flex;flex-direction:column;justify-content:space-between}
+.car .q span{font-family:Cormorant,serif;color:#6b6358}
+.car .v{width:230px;height:284px;border-radius:8px;flex:none}
+.car .nav{position:absolute;top:50%;width:28px;height:28px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25);border:0;transform:translateY(-50%)}
+.cust{display:flex;gap:12px;overflow:hidden;justify-content:center;margin-top:40px}
+.cust .cc{width:166px;flex:none;background:#f8f6f1;border-radius:8px;padding:8px 8px 10px;text-align:left;font-size:9px}
+.cust .cc .who{display:flex;gap:6px;align-items:center;margin-bottom:6px;font-family:Cormorant,serif;font-size:11px}
+.cust .cc .who i{width:14px;height:14px;border-radius:50%;background:#6b5a50;color:#fff;font-size:8px;font-style:normal;text-align:center;line-height:14px}
+.cust .cc .ph{height:210px;margin-bottom:6px;border-radius:4px}
+.stars{color:#2c9b6b;letter-spacing:2px;font-size:12px}
+.why{background:#f8f6f1;padding:60px 24px}.why p{max-width:620px;margin:0 auto 20px;font-size:13px}
+.why h2{max-width:640px;margin:0 auto 22px}
+.faq{max-width:480px;margin:0 auto;text-align:left}
+.faq .eb{text-align:center;font-size:10px;margin-bottom:14px}
+.faq h3{font-family:Cormorant,serif;font-weight:400;font-size:20px;margin:40px 0 16px}
+.faq .acc>button{text-transform:none;letter-spacing:0;font-size:13px;font-weight:400;padding:12px 0}
+.faq .acc .body{font-size:13px}
+.rev{background:#f8f6f1;padding:50px 24px 70px;text-align:center}
+.rev h2{font-family:Cormorant,serif;font-weight:400;font-size:30px}
+.rev .score{font-size:20px;margin-top:6px}.rev .score .gr{display:inline-block;background:#00b67a;color:#fff;font-size:14px;padding:0 4px;letter-spacing:3px;margin-left:6px;vertical-align:middle}
+.rev .based{font-size:14px;margin-top:6px}
+.rcar{display:flex;gap:12px;justify-content:center;overflow:hidden;margin:26px 0;position:relative}
+.rc{width:164px;background:#fff;border-radius:12px;padding:12px 10px 14px;box-shadow:0 2px 8px rgba(0,0,0,.1);flex:none;font-size:11px}
+.rc .stars{font-size:14px}.rc h4{font-size:15px;font-weight:500;margin:4px 0 8px}.rc p{height:96px;overflow:hidden;color:#555}
+.rc .more{display:block;font-size:11px;margin:4px auto;background:none;border:0;text-decoration:underline}.rc.open p{height:auto;overflow:visible}
+.rc .by{margin-top:10px;font-size:11px}
+.btn{display:inline-block;background:#111;color:#fff;border:0;border-radius:30px;padding:10px 20px;font-size:12px}
+.journal{padding:30px 24px 50px}
+.journal .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.journal h2{font-family:Cormorant,serif;font-weight:400;font-size:28px}
+.jg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+.jg .ph{aspect-ratio:1/1.5;margin-bottom:12px}.jg .ph.s{aspect-ratio:1.5/1}
+.jg h3{font-family:Cormorant,serif;font-weight:400;font-size:18px;margin-bottom:8px}.jg p{font-size:11px;color:#444}
+.jnav{display:flex;gap:8px;justify-content:center;margin-top:16px}.jnav button{border:1px solid #bbb;background:#fff;border-radius:30px;padding:4px 14px;font-size:11px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);background:#f8f6f1;text-align:center}
+.trust div{padding:34px 24px;border-left:1px solid #e4e0d8}.trust div:first-child{border-left:0}
+.trust h3{font-family:Cormorant,serif;font-weight:400;font-size:15px;margin:10px 0 6px}.trust p{font-size:9px;color:#777}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#111;color:#fff;padding:10px 18px;border-radius:30px;font-size:13px;z-index:200;display:none}
+.toast.on{display:block}
+@media(max-width:900px){
+.announce{padding:0 10px}
+.product{grid-template-columns:minmax(0,1fr)}.info{min-width:0}.ing{grid-template-columns:1fr}.ing .c h3{max-width:55%}.ba h2{font-size:28px}.info{padding:30px 18px}.hdr{height:60px;padding:0 14px}.hdr nav{display:none}.logo{font-size:26px}
+.gallery .g{aspect-ratio:1/1.1}
+.bacard{grid-template-columns:1fr}.bacard .ph{grid-column:auto}
+.car .q,.car .v{width:76vw}.jg{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr}.sec{padding:40px 16px}
+.fgrid{gap:22px 24px}.fgrid div:not(.h6){width:135px}.badges{grid-template-columns:repeat(4,1fr)}
+}
+</style></head><body>
+
+<div class="announce"><button aria-label="Précédent">‹</button><span>Livraison gratuite &amp; internationale</span><button aria-label="Suivant">›</button></div>
+<header class="hdr"><nav><span>Nos produits</span><span>Études</span><span>Congrès</span></nav>
+<div class="logo">Sublime<small>Laboratoire</small></div>
+<div class="right"><span>Français ⌄</span><i>👤</i><i>⌕</i><i>🛍</i></div></header>
+
+<main>
+<section class="product">
+ <div class="gallery" id="gal"></div>
+ <div class="info"><div class="info-in">
+  <div class="vendor">DERMONUTRITION · SCIENCE FRANÇAISE · BEAUTÉ RÉGÉNÉRATIVE</div>
+  <h1>Peau, Ongles &amp; Cheveux - Collagène Rejuva</h1>
+
+  <div class="lbl">S'abonner</div>
+  <div class="plan sel" data-plan="90" style="padding-top:20px">
+   <span class="badge">Recommandé · Cure de 90 jours</span>
+   <div class="top"><div><div class="nm"><span class="radio"></span>90 jours</div><span class="pill">Économisez 23 % par mois</span></div>
+    <div class="price"><s>89 €/mois</s><b>69 €/mois</b><small>207 € au total · 2,30 €/jour</small></div></div>
+   <ul class="checks"><li>3 flacons · Cure de 90 jours</li><li>Cadeau de bienvenue offert (valeur de 86 €)</li><li>Économies maximales - le prix par prise le plus bas</li><li>Garantie satisfait ou remboursé de 90 jours</li><li>Sans engagement</li><li>Livraison offerte</li><li>Modifiable ou résiliable à tout moment</li></ul>
+   <div class="gift" id="gift"><button type="button"><div class="ph">cadeau</div><div class="gt"><b>Cadeau de bienvenue offert</b><span>Valeur de 86 €</span></div><span class="pl">+</span></button>
+    <div class="gd">Équilibre Purifiant · 60 gélules<br>Votre cadeau de bienvenue offert avec votre abonnement de 3 mois.</div></div>
+  </div>
+
+  <div class="lbl">S'abonner</div>
+  <div class="plan" data-plan="30"><div class="top"><div><div class="nm"><span class="radio"></span>30 jours</div><span class="pill">Économisez 11 % par mois</span></div>
+   <div class="price"><s>89 €/mois</s><b>79 €/mois</b><small>2,63 €/jour</small></div></div></div>
+
+  <div class="lbl">Achat unique</div>
+  <div class="plan" data-plan="once"><div class="top"><div class="nm"><span class="radio"></span>30 jours</div>
+   <div class="price"><b>89 €</b><small>+ 4,90 € de frais de livraison</small></div></div></div>
+
+  <div class="desc">
+   <p>Une approche globale de la beauté de l’intérieur, pour une peau visiblement plus ferme, des cheveux et des ongles renforcés.</p>
+   <p>Notre complexe ENDOGENCOLLAG™ accompagne les mécanismes naturels de régénération de l’organisme et contribue à préserver la fermeté de la peau ainsi qu’à atténuer les signes visibles de l’âge.</p>
+   <p>Il soutient les mécanismes biologiques impliqués dans l’activité des fibroblastes, cellules clés de la production naturelle de collagène, d’élastine et d’acide hyaluronique, ainsi que dans le maintien de la kératine. Il contribue ainsi à améliorer l’élasticité, la densité et l’éclat de la peau.</p>
+   <p style="font-weight:400">Grâce à son complexe antioxydant, il aide également à protéger les cellules contre le stress oxydatif, impliqué dans le vieillissement prématuré.</p>
+  </div>
+  <div class="vids" id="vids"></div>
+  <div class="arrows"><button type="button" id="vprev">‹</button><button type="button" id="vnext">›</button></div>
+
+  <div class="benefits"><div class="t">Bénéfices :</div>
+   <div class="stats"><div><b>+65%</b><span>d'hydratation</span></div><div><b>+59%</b><span>de fermeté</span></div><div><b>+44%</b><span>d'uniformité du teint</span></div></div></div>
+
+  <div class="buy"><div class="qty"><button type="button" id="qm" aria-label="Diminuer la quantité">−</button><span id="qn">1</span><button type="button" id="qp" aria-label="Augmenter la quantité">+</button></div>
+   <button class="atc" type="button" id="atc">Ajouter au panier | 207 €</button></div>
+
+  <div class="guar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.4"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>
+   <div><b>Garantie satisfait ou remboursé de 90 jours</b><p>Essayez la cure complète de 90 jours. Pas satisfait ? Nous vous remboursons.</p></div></div>
+
+  <div class="acc" style="margin-top:20px"><button type="button">Ingrédients</button><div class="body"><div>Ingrédients pour 2 gélules : Peptides de collagène marin (poisson) - Acide Silicique 300mg dont 9mg de Silicium, fibre de gomme d'Acacia, gélule végétale (HPMC), Vitamine C (Acide L. Ascorbique) - 42 mg (50% AR*), levure enrichie en sélénium 0,2% - 27,6µg (50% AR*), Trans-resveratrol extrait de racine de Polygonum cuspidatum (resvératrol 98%) 10 mg, jus de melon séché hautement concentré en SOD (Cucumis melo L.) 10 mg (dont Superoxyde Dismutase SOD - 50 UI**), extrait de jus de grenade (Punica granatum) 10 mg, oléorésine riche en astaxanthine extraite de l’algue Haematococcus pluvialis 10 mg - astaxanthine 0,3 mg.<br>*AR = Apports de référence<br>**UI = Unités Internationales</div></div></div>
+  <div class="acc"><button type="button">Conseils d'utilisation</button><div class="body"><div><h4>Instructions</h4>Prendre 2 gélules par jour avec un grand verre d'eau pendant les repas.<h4>Précautions d'emploi</h4>Utilisation déconseillée chez les femmes enceintes et allaitantes et chez les personnes sous traitement médicamenteux. Usage prolongé déconseillé. Ne doit pas être consommé si d’autres compléments alimentaires contenant des esters d’astaxanthine sont consommés le même jour.</div></div></div>
+
+  <div class="badges" id="badges"></div>
+  <div class="might">Vous aimerez aussi</div>
+  <div class="cards"><div><div class="ph">produit</div>Équilibre Purifiant – Complément imperfections<u>Choisir les options</u></div><div><div class="ph">produit</div>Éclat Régénéré – Complément taches brunes<u>Choisir les options</u></div></div>
+  <div class="insta">◎</div>
+ </div></div>
+</section>
+
+<section class="fixed"><span class="lab">Image de fond fixe (placeholder)</span>
+ <div class="big"><span>COLLAGÈNE REJUVA</span><span>soutient la régénération des</span><span>structures profondes de la peau.</span></div>
+ <div class="fgrid"><div class="h6">Efficacité prouvée :</div><div><b>+65%</b>d'Hydratation</div><div><b>+59%</b>de Fermeté</div><div><b>+47%</b>de Douceur</div><div><b>+44%</b>Éclat &amp; Uniformité</div></div>
+</section>
+
+<section class="sec" style="padding-bottom:30px">
+ <h2>Ingrédients clés</h2>
+ <p class="sub">16 brevets exclusifs.<br>Une sélection d’ingrédients rares<br>et précieux qui capturent l’essence de notre savoir-faire.<br>L’excellence technologique au service de votre beauté.</p>
+ <div class="ing" id="ing"></div>
+ <button class="seeall" id="seeall" type="button">Tout afficher 7 ⌄</button>
+</section>
+
+<section class="sec ba" style="padding-top:20px">
+ <h2>Plus de 16 essais cliniques humains menés avec soin</h2>
+ <p class="sub" style="font-size:12px">avec plus de 1000 retours et témoignages d'utilisateurs réels</p>
+ <div class="thumbs"><button type="button" id="bprev">‹</button><span id="bthumbs" style="display:flex;gap:14px"></span><button type="button" id="bnext">›</button></div>
+ <div class="bacard"><div class="ph"><div>photo avant<span>AVANT</span></div><div>photo après<span>APRÈS</span></div></div><div class="tx"><div id="bq"></div><div class="tags" id="btags"></div></div></div>
+</section>
+
+<section class="sec rt" style="padding-bottom:0">
+ <h2>Recommandé par les <em>experts du secteur</em></h2>
+ <p class="sub" style="max-width:480px;font-size:12px">Si les dermatologues et les chirurgiens nous font confiance, c'est parce que Sublime repose sur 120+ études cliniques menées sur plus de 2300 volontaires. Notre promesse : une efficacité mesurable, ancrée dans la réalité des résultats.</p>
+ <div class="car" id="pro"></div>
+</section>
+
+<section class="sec rt" style="padding-bottom:50px">
+ <h2>Choisi par plus de 10 000 clients</h2>
+ <p class="sub" style="max-width:420px;font-size:12px">Les clients nous font confiance en tant que première maison de nutricosmétique française où les formules ne se contentent pas d'adoucir les rides, elles réécrivent la mémoire de la peau. Plus de 16 études cliniques rigoureuses et plus de 1000 témoignages de clients conquis.</p>
+ <div class="cust" id="cust"></div>
+</section>
+
+<section class="why sec rt">
+ <h2>Pourquoi le collagène est l’indispensable beauté à ne pas négliger ?</h2>
+ <p>Autrefois réservé aux dermatologues et experts beauté, le collagène est aujourd’hui au cœur des routines bien-être modernes et ce, pour de bonnes raisons. Il s'agit de la protéine la plus abondante de notre organisme, il constitue l’armature essentielle d’une peau ferme, lisse et éclatante.</p>
+ <p>Mais à partir de la vingtaine, sa production naturelle diminue progressivement, laissant place aux premiers signes visibles du vieillissement : ridules, perte de fermeté, diminution de l’élasticité et teint terne.</p>
+ <p>Découvrez la nouvelle génération de compléments en collagène, à la fois innovants, scientifiquement validés et élégants. Loin d’être une simple tendance, l'apport en collagène s’impose désormais comme un pilier incontournable des soins de la peau.</p>
+ <p>Particulièrement connus, les peptides de collagène marin se distinguent par leur excellente biodisponibilité et leur capacité à favoriser la synthèse naturelle de collagène. Résultat : une peau visiblement repulpée, des ongles renforcés, des cheveux plus brillants, et une souplesse articulaire retrouvée.</p>
+</section>
+
+<section class="sec faq">
+ <div class="faq"><div class="eb">Nous sommes là pour vous aider</div><h2 style="text-align:center;font-size:30px">Questions fréquemment posées</h2>
+  <h3>Commande</h3>
+  <div class="acc"><button type="button">Expédiez-vous à l'étranger ?</button><div class="body"><div>Oui, nous livrons partout dans le monde. Des frais de livraison s'appliquent et seront ajoutés au moment du paiement. Nous proposons des réductions et des promotions toute l'année, alors restez connectés pour découvrir des offres exclusives.</div></div></div>
+  <div class="acc"><button type="button">Combien de temps faudra-t-il pour recevoir mes commandes ?</button><div class="body"><div>Cela dépend de votre localisation. Les commandes traitées en France prennent entre 5 et 7 jours ouvrés pour arriver. Les livraisons à l'étranger peuvent prendre entre 7 et 16 jours. Les détails de livraison seront indiqués dans votre e-mail de confirmation.</div></div></div>
+  <div class="acc"><button type="button">Vous avez une question ?</button><div class="body"><div>Vous pouvez nous contacter via notre page de contact ! Nous serons ravis de vous aider.</div></div></div>
+ </div>
+</section>
+
+<section class="rev">
+ <h2>Nos clients en parlent mieux que nous !</h2>
+ <div class="score">Excellent <b>4,7 / 5</b> <span class="gr">★★★★★</span></div>
+ <div class="based">basé sur <u>1 067</u> avis</div>
+ <div class="rcar" id="rcar"></div>
+ <button class="btn" type="button" id="viewall">Tout afficher</button>
+</section>
+
+<section class="journal">
+ <div class="hd"><h2>Le Journal</h2><button class="btn" type="button">Tout voir</button></div>
+ <div class="jg">
+  <div><div class="ph">image article</div><h3>Meilleur Collagène Peau Mature : Top 5 (2026)</h3><p>Choisir un complément de collagène est une décision qui mérite une lecture attentive des formules, et non une simple comparaison de prix. Ce guide analyse cinq références, Collagène Rejuva de La...</p></div>
+  <div><div class="ph">image article</div><h3>Meilleur Complément Mélasma : Comparatif 2026</h3><p>Le mélasma reste l'une des préoccupations pigmentaires les plus complexes à gérer : récidivant, multifactoriel, sensible aux UV comme aux fluctuations hormonales, il résiste souvent aux soins topi...</p></div>
+  <div><div class="ph s">image article</div><h3>Meilleur Complément Fermeté : Top 6 (2026)</h3><p>Votre peau se relâche, perd en densité et en tonicité : ce guide compare les six meilleurs compléments fermeté disponibles en France en 2026. Il couvre les actifs clés, peptides de collagène, si...</p></div>
+ </div>
+ <div class="jnav"><button type="button">Précédent</button><button type="button">Suivant</button></div>
+</section>
+
+<section class="trust">
+ <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Livraison dans le monde entier</h3><p>Recevez votre commande partout dans le monde.</p></div>
+ <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.3"><path d="M2 6h11v10H2zM13 9h5l3 3v4h-8"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><h3>Expédition rapide</h3><p>Expédition ultra rapide en 48 heures.</p></div>
+ <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.3"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h3v5H4zM17 14h3v5h-3z"/></svg><h3>Service client</h3><p>Nous sommes disponibles du lundi au vendredi pour répondre à vos questions.</p></div>
+ <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.3"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg><h3>Paiement sécurisé</h3><p>Vos informations de paiement sont traitées en toute sécurité.</p></div>
+</section>
+</main>
+
+<div class="modal" id="modal"><div class="box"><button class="x" type="button" aria-label="Fermer">×</button><div id="mbody"></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2200)};
+/* gallery */
+const gnames=['Photo principale (flacon, visage)','Endogencollag','Bénéfices cheveux','Bénéfices peau','Visuel 5','Visuel 6','Remplace 8+ compléments','Résultats beauté visibles (timeline)','Prescrit par les dermatologues','Visuel 10','Visuel 11'];
+$('#gal').innerHTML=gnames.map((n,i)=>`<div class="g ph${i==0?' main':''}" data-i="${i}">Image ${i+1}<br>${n}<span class="zoom">+</span></div>`).join('');
+$('#gal').addEventListener('click',e=>{const g=e.target.closest('.g');if(!g)return;openM(`<div class="ph" style="height:420px">${g.innerText.replace('+','')}</div>`)});
+/* modal */
+function openM(h){$('#mbody').innerHTML=h;$('#modal').classList.add('on')}
+$('#modal').addEventListener('click',e=>{if(e.target.id=='modal'||e.target.classList.contains('x'))$('#modal').classList.remove('on')});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')$('#modal').classList.remove('on')});
+/* plans */
+const plans={'90':{t:'Ajouter au panier | 207 €',unit:207},'30':{t:'Ajouter au panier | 79 €',unit:79},'once':{t:'Ajouter au panier | 89 €',unit:89}};
+let plan='90',qty=1;
+function upd(){$('#atc').textContent=`Ajouter au panier | ${plans[plan].unit*qty} €`;$('#qn').textContent=qty}
+document.querySelectorAll('.plan').forEach(p=>p.addEventListener('click',()=>{document.querySelectorAll('.plan').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');plan=p.dataset.plan;upd()}));
+$('#qm').onclick=()=>{qty=Math.max(1,qty-1);upd()};$('#qp').onclick=()=>{qty++;upd()};
+$('#atc').onclick=()=>toast('Aperçu : pas d’ajout au panier');
+$('#gift>button').onclick=e=>{e.stopPropagation();const g=$('#gift');g.classList.toggle('open');g.querySelector('.pl').textContent=g.classList.contains('open')?'−':'+'};
+document.querySelectorAll('.acc>button').forEach(b=>b.addEventListener('click',()=>b.parentElement.classList.toggle('open')));
+/* videos */
+const vids=$('#vids');for(let i=1;i<=7;i++)vids.insertAdjacentHTML('beforeend',`<div class="ph">vidéo ${i}</div>`);
+let vo=0;$('#vnext').onclick=()=>{vo=Math.min(2,vo+1);vids.scrollTo({left:vo*172,behavior:'smooth'})};$('#vprev').onclick=()=>{vo=Math.max(0,vo-1);vids.scrollTo({left:vo*172,behavior:'smooth'})};
+/* badges */
+$('#badges').innerHTML=['Fabriqué en France','Certifié','Naturel','Sans OGM','Sans gluten','ISO','EFSA','FDA'].map(n=>`<div class="ph">${n}</div>`).join('');
+/* ingredients */
+const ings=[
+['Complexe de Silicium Bioactif Breveté','Fermeté','Aide le corps à produire naturellement son propre collagène, acide hyaluronique, élastine et kératine, tout en stabilisant le réseau de collagène. Il contribue ainsi à maintenir l’intégrité structurelle de la peau et sa fermeté pour une vitalité durable.',['Une élasticité retrouvée pour un visage rebondi.','Une peau visiblement plus pulpeuse et résistante.','Des ongles incassables et des cheveux plus denses.','Une structure interne profondément renforcée.']],
+['Extrait breveté de Super-Antioxydants de Melon concentré en SOD','Vitalité','Antioxydant naturel puissant qui protège les cellules, ralentit le vieillissement et favorise la santé globale.',['Une peau lumineuse et un éclat naturel.','Une profonde sensation de vitalité globale.','Une énergie constante, sans baisse de régime.','Une sensation de jeunesse durable.']],
+['Astaxanthine','Protection',"L'antioxydant naturel pour protéger la peau, prévenir le vieillissement et renforcer la vitalité cellulaire.",['Un bouclier invisible contre les agressions extérieures.','Une énergie cellulaire constante, sans baisse de régime.','Une peau résiliente, apaisée et protégée.']],
+['Trans-Resvératrol','Éclat','Pour une protection cellulaire optimale, un vieillissement ralenti et une peau éclatante.',["Un éclat rayonnant, comme illuminé de l'intérieur.",'Un teint reposé et vibrant de santé.','Une mine fraîche, tout en subtilité']],
+['Extrait de Grenade','Renouveau','Antioxydant puissant, stimule le renouvellement cellulaire et possède une action régénératrice, photoprotectrice et apaisante.',['Un teint frais et régénéré.','Une peau apaisée, sans aucune rougeur.','Une réparation cutanée active tout au long de la journée.']],
+['Vitamine C','Vitalité','Protège les cellules du stress oxydatif et renforce la fonction barrière de la peau.',['Une peau renforcée, visiblement moins sensible.','Une barrière d’hydratation scellée et préservée.','Un regard et un teint durablement éclatants.']],
+['Levure enrichie en Sélénium','Résilience','Renforce les défenses immunitaires et protège les cellules des dommages causés par les radicaux libres.',['Une force intérieure et un bien-être profonds.','Un système immunitaire fortifié, prêt à tout.','Une protection intense, de l\'intérieur vers l\'extérieur.']]];
+$('#ing').innerHTML=ings.map((g,i)=>`<button class="c${i==6?' extra':''}" data-i="${i}" type="button"><h3>${g[0]}</h3><small>${g[1]}</small><div class="ph">image</div><span class="plus">+</span></button>`).join('');
+$('#ing').addEventListener('click',e=>{const c=e.target.closest('.c');if(!c)return;const g=ings[c.dataset.i];openM(`<div class="ph">image ${g[0]}</div><h3 style="margin-top:18px">${g[0]}</h3><p>${g[2]}</p><h4>Des Résultats Concrets</h4><ul>${g[3].map(x=>`<li>${x}</li>`).join('')}</ul>`)});
+$('#seeall').onclick=()=>{const a=$('#ing').classList.toggle('all');$('#seeall').textContent=a?'Voir moins ⌃':'Tout afficher 7 ⌄'};
+/* before/after */
+const ba=[["Mon teint est plus éclatant et reposé. Certaines ridules sont moins visibles et mes ongles sont plus forts.",["Anti-âge","Stimule le collagène"]],
+["Ma peau est soyeuse et hydratée, et j'ai constaté une amélioration notable du taux de croissance général de mes cheveux.",["Peau lisse","Racines capillaires plus fortes","Santé de la peau"]],
+["Mon visage est incroyablement épais et robuste, et je remarque sincèrement une nette amélioration de la fermeté de ma peau.",["Peau hydratée","Anti-âge","Peau ferme"]],
+["Avant, j'avais du mal avec la chute quotidienne de mes cheveux, mais ce complément a considérablement réduit ma perte de cheveux. L'épaisseur globale de mes cheveux s'est tellement améliorée !",["Des cheveux plus épais","Une chute de cheveux diminuée","Des cheveux plus forts"]],
+["J'ai 70 ans, et après 4 mois de prise de Sublime Rejuva Collagen, je ressens vraiment la différence. Mon visage est beaucoup plus ferme, et mes articulations du genou sont nettement moins douloureuses quand je marche.",["Des cheveux plus épais","Une chute de cheveux diminuée","Des cheveux plus forts"]]];
+let bi=2;$('#bthumbs').innerHTML=ba.map((_,i)=>`<button class="t" data-i="${i}" type="button" aria-label="Témoignage ${i+1}"></button>`).join('');
+function bset(i){bi=(i+ba.length)%ba.length;document.querySelectorAll('#bthumbs .t').forEach((t,k)=>t.classList.toggle('on',k==bi));$('#bq').textContent='"'+ba[bi][0]+'"';$('#btags').innerHTML=ba[bi][1].map(t=>`<span>${t.toUpperCase()}</span>`).join('')}
+$('#bthumbs').addEventListener('click',e=>{const t=e.target.closest('.t');if(t)bset(+t.dataset.i)});$('#bprev').onclick=()=>bset(bi-1);$('#bnext').onclick=()=>bset(bi+1);bset(2);
+/* pro carousel */
+const pro=[["Équilibre Purifiant va au-delà d'un détox traditionnel. C'est une formule d'une grande rigueur scientifique qui filtre le système pour révéler une peau saine et revitalisée.","Sarah"],['video'],["D'un point de vue pharmacologique, le standard de fabrication de Sublime Laboratoire est exceptionnellement élevé. Leurs tests cliniques garantissent que les ingrédients actifs fournissent des résultats mesurables et prouvés, plutôt que de vaines promesses.","Laurence"],['video'],["Je leur fais confiance parce que leurs formulations allient des ingrédients naturels à une précision clinique.","Marie"],['video']];
+$('#pro').innerHTML=`<button class="nav" style="left:14px" type="button" id="pl">‹</button>`+pro.map(p=>p[1]?`<div class="q">“${p[0]}”<span>${p[1]}</span></div>`:`<div class="v ph">vidéo témoignage</div>`).join('')+`<button class="nav" style="right:14px" type="button" id="pr">›</button>`;
+let po=0;const proEl=$('#pro');const sl=d=>{po=Math.max(0,Math.min(3,po+d));proEl.scrollTo({left:po*300,behavior:'smooth'})};proEl.style.justifyContent='flex-start';proEl.style.padding='0 24px';
+$('#pl').onclick=()=>sl(-1);$('#pr').onclick=()=>sl(1);
+/* customers */
+const cu=[['R','Rebecca','Ma peau est incroyablement repulpée et hydratée, et mes ridules sont visiblement plus douces'],['S','Sarah J.','Le coup de fouet beauté parfait. Ma peau a retrouvé son élasticité et mes ongles sont indestructibles.'],['C','Chloé M.','Mes cheveux sont visiblement plus épais et j\'en perds beaucoup moins sous la douche !'],['N','Nathalie P.','Enfin un collagène qui marche ! L\'hydratation en profondeur me donne un éclat constant et naturel.'],['T','Tanush','J\'ai remarqué une énorme différence dans l\'élasticité de ma peau et le volume général de mes cheveux'],['A','Ada P.','Les personnes de plus de 25 ans devraient commencer à prendre des suppléments de collagène !'],['C','Camille L.','Moins de cheveux dans ma brosse et plus aucune plaque de peau sèche. Je recommande vivement ce produit !']];
+$('#cust').innerHTML=cu.map(c=>`<div class="cc"><div class="who"><i>${c[0]}</i>${c[1]}</div><div class="ph">vidéo</div><div class="stars">★★★★★</div><div>${c[2]}</div></div>`).join('');
+$('#cust').style.justifyContent='flex-start';$('#cust').style.padding='0 24px';
+/* reviews */
+const rv=[['La peau est plus douce','Je viens de terminer ma cure et je suis absolument enchantée des résultats ! Ma peau est plus douce, plus lisse et visiblement moins marquée. J\'ai également constaté un réel confort au niveau de mes articulations. Quel bénéfice inattendu !','Nathalie D.'],['Mon préféré','Ce produit est vraiment un de mes coups de cœur ! Sa formule complète fait des merveilles aussi bien pour la peau que pour la pousse des cheveux. Après un mois d\'utilisation, ma peau est plus lumineuse et mes cheveux sont doux, soyeux et surtout, visiblement plus forts.','Lucie M.'],['Résultats visibles','Je suis absolument ravie des résultats : mes cheveux poussent plus vite et les imperfections de mon visage ont visiblement diminué. Je continue ma cure sans hésiter !','Thayana D.'],['Des ongles plus forts','Des ongles plus forts, une peau éclatante, des cheveux brillants… J’adore ! J’ai remarqué les effets après seulement 3 semaines de cure. N’hésitez pas, foncez !','Mariane G.'],['Une peau vraiment éclatante','Une peau plus douce et plus éclatante ! J\'ai essayé le soin et j\'en suis vraiment satisfaite. J\'ai essayé de nombreuses marques, mais celle-ci est de loin ma préférée.','Mathilde A.'],['Effet visible à long terme','J\'ai commencé il y a trois mois et je vois de vrais résultats ! Je suis très satisfaite : les ridules autour de mes yeux ont disparu, je perds moins de cheveux et je vois de nouvelles pousses.','Stéphanie K.']];
+$('#rcar').innerHTML=rv.map(r=>`<div class="rc"><div class="stars">★★★★★</div><h4>${r[0]}</h4><p>${r[1]}</p><button class="more" type="button">Afficher plus</button><div class="by">${r[2]}</div></div>`).join('');
+$('#rcar').style.cssText+=';justify-content:flex-start;padding:6px 24px';
+$('#rcar').addEventListener('click',e=>{if(e.target.classList.contains('more')){const c=e.target.closest('.rc');c.classList.toggle('open');e.target.textContent=c.classList.contains('open')?'Afficher moins':'Afficher plus'}});
+$('#viewall').onclick=()=>toast('Aperçu : page des avis non incluse');
+</script>
+</body></html>
