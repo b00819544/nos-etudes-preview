@@ -2,13 +2,13 @@
 @font-face{font-family:B612;font-style:normal;font-weight:700;font-display:swap;src:url("https://www.labsublime.com/cdn/shop/t/23/assets/b612-bold.woff2?v=113618866533122165611795530614") format("woff2")}
 *{box-sizing:border-box}body{margin:0;font-family:B612,Helvetica,Arial,sans-serif;color:#1a1a1a;background:#fff;line-height:1.5}
 .note{background:#2b1b16;color:#fff;font-size:12px;text-align:center;padding:9px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 28px 64px}a{color:inherit}
+:root{--m:clamp(24px,7.5vw,120px)}.wrap{max-width:none;padding:0 var(--m) 56px}a{color:inherit}
 .meta{font-size:13px;color:#6b6358;margin:26px 0 0}
 h1{letter-spacing:-0.05em;font-family:'Bricolage Grotesque',Helvetica,Arial,sans-serif;font-weight:400;font-size:clamp(40px,6vw,64px);margin:26px 0 10px;text-align:center}
 .sub{color:#6b6358;margin:0 0 30px;text-align:center}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:44px}
 .tab{font-size:13px;border:1px solid #d8d4cd;padding:8px 16px;border-radius:999px;text-decoration:none}.tab.on{background:#2b1b16;color:#fff;border-color:#2b1b16}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:64px 32px}
 .card{display:block;text-decoration:none;color:inherit}
 .card .img{position:relative;aspect-ratio:4/3;border-radius:14px}
 .chip{position:absolute;left:12px;bottom:12px;background:#fff;color:#2b1b16;border-radius:999px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:.08em}
