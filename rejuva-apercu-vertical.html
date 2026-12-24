@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Collagène Rejuva | Aperçu galerie verticale</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600&family=Josefin+Sans:wght@400;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Outfit,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1a1a1a;background:#fff}
+h1,h2,h3,h4,p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+.serif{font-family:Cormorant,Georgia,serif}
+.ph{background:repeating-linear-gradient(45deg,#e9e5df,#e9e5df 14px,#e2ddd6 14px,#e2ddd6 28px);display:flex;align-items:center;justify-content:center;text-align:center;color:#7a7268;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:10px;position:relative;overflow:hidden}
+.ph.dark{background:repeating-linear-gradient(45deg,#4a362c,#4a362c 14px,#43322a 14px,#43322a 28px);color:#d9c9bd}
+/* announcement */
+.announce{background:#2b1b16;color:#fff;font-size:12px;text-align:center;height:36px;display:flex;align-items:center;justify-content:space-between;padding:0 18vw}
+.announce button{background:none;border:0;color:#fff;font-size:16px;padding:4px 8px}
+/* header */
+.hdr{position:absolute;left:0;right:0;top:36px;z-index:20;height:90px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;pointer-events:none}
+.hdr>*{pointer-events:auto}
+.hdr nav{display:flex;gap:24px;font-size:13px;color:#2b2320;flex:1}
+.logo{text-align:center;font-family:Cormorant,serif;font-size:34px;line-height:.9;letter-spacing:.02em;color:#111}
+.logo small{display:block;font-size:11px;letter-spacing:.04em}
+.hdr .right{flex:1;display:flex;justify-content:flex-end;align-items:center;gap:20px;font-size:13px}
+.hdr .right i{font-style:normal;font-size:18px}
+/* main */
+.product{display:grid;grid-template-columns:57.4% 42.6%;position:relative}
+/* Rejuva vertical variant: full image and thumbnail rail */
+.gallery{width:min(100%,600px);min-width:0;justify-self:center;align-self:start;margin:90px 0 22px;display:grid;grid-template-columns:minmax(0,1fr) clamp(56px,6vw,82px);gap:10px;align-items:start}
+.gstage{position:relative;aspect-ratio:1156/1361;background:#f4efea;touch-action:pan-y pinch-zoom}
+.gopen{display:block;width:100%;height:100%;background:none;border:0;padding:0;cursor:zoom-in}
+.gopen img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.gnav,.gzoom{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.94);border:1px solid #ded3ca;color:#2b1b16}
+.gzoom{position:absolute;right:10px;bottom:10px;pointer-events:none;box-shadow:0 1px 5px #24161022}
+.gcontrols{display:grid;align-content:start;gap:8px;min-width:0}
+.gbuttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.gnav{width:100%;min-width:0;height:38px;border-color:transparent;background:none;padding:0}
+.gnav:hover{background:#f4efea;border-color:#ded3ca}
+.gallery svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.gthumbs{display:grid;gap:8px}
+.gthumbs button{display:block;aspect-ratio:1156/1361;overflow:hidden;width:100%;padding:3px;border:1px solid #d9d1c9;border-radius:3px;background:#fff}
+.gthumbs button[aria-current="true"]{border-color:#2b1b16;box-shadow:inset 0 0 0 1px #2b1b16}
+.gthumbs img{display:block;width:100%;height:100%;object-fit:contain;background:#f4efea}
+.gallery :focus-visible,.g-lightbox :focus-visible{outline:2px solid #6c4934;outline-offset:3px}.gopen:focus-visible{outline-offset:-4px}
+.gsr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.g-lightbox{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);padding:44px 8px 8px;border:0;border-radius:8px;background:#fff;overflow:visible}
+.g-lightbox::backdrop{background:#241610b8}.g-lightbox img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 80px);object-fit:contain}.g-lightbox button{position:absolute;right:6px;top:2px;width:42px;height:40px;border:0;background:none;font-size:26px}
+.info{padding:100px 40px 40px 36px}
+.info-in{position:sticky;top:20px}
+.vendor{font-size:12px;color:#6b6358;margin-bottom:14px}
+.info h1{font-family:Cormorant,serif;font-weight:400;font-size:clamp(38px,4.4vw,66px);line-height:1.3;letter-spacing:-.005em;margin-bottom:26px}
+.lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin:22px 0 10px;font-weight:500}
+.plan{border:1px solid #d8d4cd;border-radius:10px;padding:14px 18px;margin-bottom:12px;cursor:pointer;position:relative;background:#fff}
+.plan.sel{border-color:#8a8378;background:#f7f5f0;box-shadow:0 0 0 1px #8a8378 inset}
+.plan .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.plan .nm{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500}
+.radio{width:16px;height:16px;border-radius:50%;border:1px solid #333;display:inline-block;flex:none;position:relative}
+.plan.sel .radio::after{content:"";position:absolute;inset:3px;background:#222;border-radius:50%}
+.pill{display:inline-block;background:#f4d9d6;color:#9b3b32;font-size:12px;padding:2px 12px;border-radius:12px;margin:8px 0 0 28px}
+.price{text-align:right}.price s{color:#8a8378;font-size:12px;margin-right:8px}.price b{font-size:19px;font-weight:500}.price small{display:block;color:#6b6358;font-size:12px;margin-top:2px}
+.badge{position:absolute;top:-12px;left:12px;background:#7d2b2b;color:#fff;font-size:11px;letter-spacing:.08em;padding:3px 10px;border-radius:4px;text-transform:uppercase}
+.checks{list-style:none;padding:0;margin:16px 0 14px 28px;font-size:14px}
+.checks li{margin:6px 0}.checks li::before{content:"✓";font-weight:600;margin-right:12px}
+.gift{border:1px solid #b9b1a6;border-radius:8px;background:#fff;margin:6px 0 4px}
+.gift>button{width:100%;border:0;background:none;display:flex;align-items:center;gap:14px;padding:8px 14px 8px 8px;text-align:left}
+.gift .ph{width:48px;height:56px;border-radius:4px;flex:none;font-size:8px;padding:2px}
+.gift .gt b{display:block;font-weight:500;font-size:14px}.gift .gt span{color:#9b3b32;font-size:13px}
+.gift .pl{margin-left:auto;font-size:20px}
+.gift .gd{display:none;padding:0 14px 12px 70px;font-size:13px;color:#4c4540}.gift.open .gd{display:block}
+.desc{margin-top:26px;font-size:14.5px}.desc p{margin-bottom:18px}.desc p:first-child{font-weight:600}
+.vids{display:flex;gap:10px;overflow:hidden;margin:6px 0 10px}
+.vids .ph{width:76px;height:136px;border-radius:14px;flex:none;font-size:9px}
+.arrows{display:flex;justify-content:center;gap:8px;margin-bottom:14px}
+.arrows button{width:26px;height:26px;border-radius:50%;border:0;background:#e8e6e2;font-size:12px}.arrows button+button{background:#222;color:#fff}
+.benefits{border-top:1px solid #222;border-radius:12px 12px 0 0;margin-top:16px;padding-top:16px}
+.benefits .t{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px;font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;border-bottom:1px solid #222;padding-bottom:16px}
+.stats div{border-top:1px solid #aaa;padding-top:8px}
+.stats b{display:block;font-family:Cormorant,serif;font-weight:400;font-size:34px;line-height:1}
+.stats span{font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.buy{display:flex;gap:12px;margin:20px 0}
+.qty{display:flex;align-items:center;border:1px solid #222;border-radius:30px;height:44px;padding:0 4px}
+.qty button{border:0;background:none;width:30px;font-size:16px}.qty span{width:26px;text-align:center;font-size:13px}
+.atc{flex:1;border:0;background:#111;color:#fff;border-radius:30px;height:44px;font-size:14px;cursor:pointer}
+.guar{background:#f7f3ee;border:1px solid #e6dfd6;border-radius:10px;padding:14px 16px;display:flex;gap:14px;font-size:14px}
+.guar svg{flex:none}.guar b{font-weight:600;display:block;margin-bottom:2px}.guar p{color:#4c4540}
+.acc{border-top:1px solid #ddd}.acc:last-of-type{border-bottom:1px solid #ddd}
+.acc>button{width:100%;background:none;border:0;display:flex;justify-content:space-between;align-items:center;padding:16px 0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
+.acc>button::after{content:"⌄";font-size:16px;transition:transform .2s}
+.acc.open>button::after{transform:rotate(180deg)}
+.acc .body{max-height:0;overflow:hidden;transition:max-height .3s;font-size:13.5px;color:#3d3833}
+.acc.open .body{max-height:900px}.acc .body div{padding:0 0 16px}
+.acc h4{font-size:13px;margin:8px 0 4px;font-weight:600}
+.badges{margin:26px 0 0}.badges img{display:block;width:100%;height:auto}
+/* fixed bg */
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#111;color:#fff;padding:10px 18px;border-radius:30px;font-size:13px;z-index:200;display:none}
+.toast.on{display:block}
+@media(min-width:901px){
+.product{width:calc(100% - clamp(48px,8vw,128px));max-width:1180px;margin-inline:auto;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:clamp(24px,3.4vw,48px)}
+.gallery{width:100%}
+.info{min-width:0;padding:90px 0 40px}
+}
+@media(max-width:900px){
+.announce{padding:0 10px}
+.product{grid-template-columns:minmax(0,1fr)}.info{min-width:0}.info{padding:30px 18px}.hdr{height:60px;padding:0 14px}.hdr nav{display:none}.logo{font-size:26px}
+.gallery{width:min(calc(100% - 28px),600px);grid-template-columns:minmax(0,1fr) clamp(44px,12vw,64px);gap:8px;margin:60px 0 0}.gthumbs{gap:5px}.gcontrols{gap:5px}.gbuttons{gap:0}.gnav{height:34px}.gzoom{right:6px;bottom:6px}
+}
+@media(max-width:360px){
+.gallery{grid-template-columns:minmax(0,1fr) 41px}.gcontrols{gap:3px}.gthumbs{gap:2px}.gnav{height:32px}
+}
+</style></head><body>
+
+<div class="announce"><button aria-label="Précédent">‹</button><span>Livraison gratuite &amp; internationale</span><button aria-label="Suivant">›</button></div>
+<header class="hdr"><nav><span>Nos produits</span><span>Études</span><span>Congrès</span></nav>
+<div class="logo">Sublime<small>Laboratoire</small></div>
+<div class="right"><span>Français ⌄</span><i>👤</i><i>⌕</i><i>🛍</i></div></header>
+
+<main>
+<section class="product">
+ <section class="gallery" id="gal" aria-label="Galerie Collagène Rejuva" aria-roledescription="carrousel">
+  <div class="gstage">
+   <button class="gopen" type="button" aria-label="Agrandir : Flacon de Collagène Rejuva">
+    <img id="gimage" src="rejuva-179-flacon.webp" alt="Flacon de Collagène Rejuva" width="1156" height="1361" fetchpriority="high" draggable="false">
+    <span class="gzoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7.5 10h5M10 7.5v5"/></svg></span>
+   </button>
+  </div>
+  <div class="gcontrols">
+   <div class="gthumbs" role="group" aria-label="Sélection de l’image"></div>
+   <div class="gbuttons" role="group" aria-label="Navigation entre les images">
+    <button class="gnav gprev" type="button" aria-label="Image précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></button>
+    <button class="gnav gnext" type="button" aria-label="Image suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
+   </div>
+  </div>
+  <span class="gsr" id="gstatus" aria-live="polite" aria-atomic="true"></span>
+ </section>
+ <div class="info"><div class="info-in">
+  <div class="vendor">DERMONUTRITION · SCIENCE FRANÇAISE · BEAUTÉ RÉGÉNÉRATIVE</div>
+  <h1>Peau, Ongles &amp; Cheveux - Collagène Rejuva</h1>
+
+  <div class="lbl">S'abonner</div>
+  <div class="plan sel" data-plan="90" style="padding-top:20px">
+   <span class="badge">Recommandé · Cure de 90 jours</span>
+   <div class="top"><div><div class="nm"><span class="radio"></span>90 jours</div><span class="pill">Économisez 23 % par mois</span></div>
+    <div class="price"><s>89 €/mois</s><b>69 €/mois</b><small>207 € au total · 2,30 €/jour</small></div></div>
+   <ul class="checks"><li>3 flacons · Cure de 90 jours</li><li>Cadeau de bienvenue offert (valeur de 86 €)</li><li>Économies maximales - le prix par prise le plus bas</li><li>Garantie satisfait ou remboursé de 90 jours</li><li>Sans engagement</li><li>Livraison offerte</li><li>Modifiable ou résiliable à tout moment</li></ul>
+   <div class="gift" id="gift"><button type="button"><div class="ph">cadeau</div><div class="gt"><b>Cadeau de bienvenue offert</b><span>Valeur de 86 €</span></div><span class="pl">+</span></button>
+    <div class="gd">Équilibre Purifiant · 60 gélules<br>Votre cadeau de bienvenue offert avec votre abonnement de 3 mois.</div></div>
+  </div>
+
+  <div class="lbl">S'abonner</div>
+  <div class="plan" data-plan="30"><div class="top"><div><div class="nm"><span class="radio"></span>30 jours</div><span class="pill">Économisez 11 % par mois</span></div>
+   <div class="price"><s>89 €/mois</s><b>79 €/mois</b><small>2,63 €/jour</small></div></div></div>
+
+  <div class="lbl">Achat unique</div>
+  <div class="plan" data-plan="once"><div class="top"><div class="nm"><span class="radio"></span>30 jours</div>
+   <div class="price"><b>89 €</b><small>+ 4,90 € de frais de livraison</small></div></div></div>
+
+  <div class="desc">
+   <p>Une approche globale de la beauté de l’intérieur, pour une peau visiblement plus ferme, des cheveux et des ongles renforcés.</p>
+   <p>Notre complexe ENDOGENCOLLAG™ accompagne les mécanismes naturels de régénération de l’organisme et contribue à préserver la fermeté de la peau ainsi qu’à atténuer les signes visibles de l’âge.</p>
+   <p>Il soutient les mécanismes biologiques impliqués dans l’activité des fibroblastes, cellules clés de la production naturelle de collagène, d’élastine et d’acide hyaluronique, ainsi que dans le maintien de la kératine. Il contribue ainsi à améliorer l’élasticité, la densité et l’éclat de la peau.</p>
+   <p style="font-weight:400">Grâce à son complexe antioxydant, il aide également à protéger les cellules contre le stress oxydatif, impliqué dans le vieillissement prématuré.</p>
+  </div>
+  <div class="vids" id="vids"></div>
+  <div class="arrows"><button type="button" id="vprev">‹</button><button type="button" id="vnext">›</button></div>
+
+  <div class="benefits"><div class="t">Bénéfices :</div>
+   <div class="stats"><div><b>+65%</b><span>d'hydratation</span></div><div><b>+59%</b><span>de fermeté</span></div><div><b>+44%</b><span>d'uniformité du teint</span></div></div></div>
+
+  <div class="buy"><div class="qty"><button type="button" id="qm" aria-label="Diminuer la quantité">−</button><span id="qn">1</span><button type="button" id="qp" aria-label="Augmenter la quantité">+</button></div>
+   <button class="atc" type="button" id="atc">Ajouter au panier | 207 €</button></div>
+
+  <div class="guar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.4"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>
+   <div><b>Garantie satisfait ou remboursé de 90 jours</b><p>Essayez la cure complète de 90 jours. Pas satisfait ? Nous vous remboursons.</p></div></div>
+
+  <div class="acc" style="margin-top:20px"><button type="button">Ingrédients</button><div class="body"><div>Ingrédients pour 2 gélules : Peptides de collagène marin (poisson) - Acide Silicique 300mg dont 9mg de Silicium, fibre de gomme d'Acacia, gélule végétale (HPMC), Vitamine C (Acide L. Ascorbique) - 42 mg (50% AR*), levure enrichie en sélénium 0,2% - 27,6µg (50% AR*), Trans-resveratrol extrait de racine de Polygonum cuspidatum (resvératrol 98%) 10 mg, jus de melon séché hautement concentré en SOD (Cucumis melo L.) 10 mg (dont Superoxyde Dismutase SOD - 50 UI**), extrait de jus de grenade (Punica granatum) 10 mg, oléorésine riche en astaxanthine extraite de l’algue Haematococcus pluvialis 10 mg - astaxanthine 0,3 mg.<br>*AR = Apports de référence<br>**UI = Unités Internationales</div></div></div>
+  <div class="acc"><button type="button">Conseils d'utilisation</button><div class="body"><div><h4>Instructions</h4>Prendre 2 gélules par jour avec un grand verre d'eau pendant les repas.<h4>Précautions d'emploi</h4>Utilisation déconseillée chez les femmes enceintes et allaitantes et chez les personnes sous traitement médicamenteux. Usage prolongé déconseillé. Ne doit pas être consommé si d’autres compléments alimentaires contenant des esters d’astaxanthine sont consommés le même jour.</div></div></div>
+
+  <div class="badges" id="badges"><img src="https://www.labsublime.com/cdn/shop/files/2-badges-black-final-8bed308e.png?v=1794578574&amp;width=1000" loading="lazy" alt="Fabriqué en France, scientifiquement prouvé, ingrédients naturels, sans OGM, sans gluten, ISO, EFSA et FDA"></div>
+ </div></div>
+</section>
+</main>
+
+<dialog class="g-lightbox" id="g-lightbox" aria-label="Image agrandie"><button type="button" aria-label="Fermer l’image">×</button><img alt=""></dialog>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2200)};
+/* gallery */
+{
+ const slides=[
+  ['rejuva-179-flacon.webp','Flacon de Collagène Rejuva'],
+  ['rejuva-179-resultats.webp','Résultats beauté visibles'],
+  ['rejuva-179-formule.webp','Présentation de la formule Rejuva'],
+  ['rejuva-179-peau.webp','Régénération de la peau'],
+  ['rejuva-179-cheveux.webp','Régénération des cheveux'],
+ ];
+ const gallery=$('#gal'), stage=gallery.querySelector('.gstage'), photo=$('#gimage');
+ const thumbs=gallery.querySelector('.gthumbs'), open=gallery.querySelector('.gopen');
+ const dialog=$('#g-lightbox'), enlarged=dialog.querySelector('img');
+ let current=0, touchStart=null, lastSwipe=-Infinity;
+ const buttons=slides.map(([url,title],i)=>{
+  const button=document.createElement('button'); button.type='button';
+  button.setAttribute('aria-label',`${i+1}. ${title}`);
+  const thumb=new Image(); thumb.src=url; thumb.alt=''; thumb.decoding='async'; thumb.draggable=false;
+  button.append(thumb); thumbs.append(button);
+  button.addEventListener('click',()=>show(i)); return button;
+ });
+ function show(i){
+  current=(i+slides.length)%slides.length;
+  const [url,title]=slides[current];
+  photo.alt=title;
+  if(photo.getAttribute('src')!==url) photo.src=url;
+  open.setAttribute('aria-label',`Agrandir : ${title}`);
+  buttons.forEach((button,k)=>{if(k===current)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current')});
+  $('#gstatus').textContent=`${current+1} sur ${slides.length} : ${title}`;
+ }
+ gallery.querySelector('.gprev').addEventListener('click',()=>show(current-1));
+ gallery.querySelector('.gnext').addEventListener('click',()=>show(current+1));
+ gallery.addEventListener('keydown',e=>{
+  if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  e.preventDefault();
+  show(e.key==='Home'?0:e.key==='End'?slides.length-1:current+(['ArrowDown','ArrowRight'].includes(e.key)?1:-1));
+  if(thumbs.contains(e.target)) buttons[current].focus();
+ });
+ stage.addEventListener('pointerdown',e=>{
+  if(e.isPrimary&&e.pointerType==='touch'&&!e.target.closest('.gnav'))touchStart={x:e.clientX,y:e.clientY,id:e.pointerId};
+ });
+ stage.addEventListener('pointercancel',()=>{touchStart=null});
+ stage.addEventListener('pointerup',e=>{
+  if(!touchStart||touchStart.id!==e.pointerId)return;
+  const dx=e.clientX-touchStart.x,dy=e.clientY-touchStart.y; touchStart=null;
+  if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.25){lastSwipe=performance.now();show(current+(dx<0?1:-1))}
+ });
+ open.addEventListener('click',e=>{
+  if(e.detail>0&&performance.now()-lastSwipe<320)return;
+  const [url,title]=slides[current]; enlarged.src=url; enlarged.alt=title; dialog.showModal();
+ });
+ dialog.querySelector('button').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+ show(0);
+}
+/* plans */
+const plans={'90':{t:'Ajouter au panier | 207 €',unit:207},'30':{t:'Ajouter au panier | 79 €',unit:79},'once':{t:'Ajouter au panier | 89 €',unit:89}};
+let plan='90',qty=1;
+function upd(){$('#atc').textContent=`Ajouter au panier | ${plans[plan].unit*qty} €`;$('#qn').textContent=qty}
+document.querySelectorAll('.plan').forEach(p=>p.addEventListener('click',()=>{document.querySelectorAll('.plan').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');plan=p.dataset.plan;upd()}));
+$('#qm').onclick=()=>{qty=Math.max(1,qty-1);upd()};$('#qp').onclick=()=>{qty++;upd()};
+$('#atc').onclick=()=>toast('Aperçu : pas d’ajout au panier');
+$('#gift>button').onclick=e=>{e.stopPropagation();const g=$('#gift');g.classList.toggle('open');g.querySelector('.pl').textContent=g.classList.contains('open')?'−':'+'};
+document.querySelectorAll('.acc>button').forEach(b=>b.addEventListener('click',()=>b.parentElement.classList.toggle('open')));
+/* videos */
+const vids=$('#vids');for(let i=1;i<=7;i++)vids.insertAdjacentHTML('beforeend',`<div class="ph">vidéo ${i}</div>`);
+let vo=0;$('#vnext').onclick=()=>{vo=Math.min(2,vo+1);vids.scrollTo({left:vo*172,behavior:'smooth'})};$('#vprev').onclick=()=>{vo=Math.max(0,vo-1);vids.scrollTo({left:vo*172,behavior:'smooth'})};
+</script>
+</body></html>
