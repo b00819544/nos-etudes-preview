@@ -25,10 +25,22 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hdr .right i{font-style:normal;font-size:18px}
 /* main */
 .product{display:grid;grid-template-columns:57.4% 42.6%;position:relative}
-.gallery{display:grid;grid-template-columns:1fr 1fr}
-.gallery .g{aspect-ratio:1/1.18;cursor:zoom-in}
-.gallery .g.main{grid-column:1/-1;aspect-ratio:1/1.18}
-.gallery .g .zoom{position:absolute;right:14px;bottom:14px;font-size:22px;color:#222;line-height:1}
+/* Rejuva: one selected product image, with a thumbnail rail */
+.gallery{width:min(100% - 32px,520px);min-width:0;justify-self:center;align-self:start;margin:90px 0 22px}
+.gstage{position:relative;aspect-ratio:1156/1361;background:#f4efea;touch-action:pan-y pinch-zoom}
+.gopen{display:block;width:100%;height:100%;background:none;border:0;padding:0;cursor:zoom-in}
+.gopen img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.gnav,.gzoom{display:grid;place-items:center;position:absolute;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.94);border:1px solid #ded3ca;color:#2b1b16;box-shadow:0 1px 5px #24161022}
+.gcontrols{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px;max-width:484px;margin:12px auto 0}.gnav{position:static;box-shadow:none}.gzoom{right:10px;bottom:10px;pointer-events:none}
+.gallery svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.gthumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.gthumbs button{display:block;aspect-ratio:1156/1361;overflow:hidden;width:100%;padding:3px;border:1px solid #d9d1c9;border-radius:3px;background:#fff}
+.gthumbs button[aria-current="true"]{border-color:#2b1b16;box-shadow:inset 0 0 0 1px #2b1b16}
+.gthumbs img{display:block;width:100%;height:100%;object-fit:contain;background:#f4efea}
+.gallery :focus-visible,.g-lightbox :focus-visible{outline:2px solid #6c4934;outline-offset:3px}.gopen:focus-visible{outline-offset:-4px}
+.gsr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.g-lightbox{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);padding:44px 8px 8px;border:0;border-radius:8px;background:#fff;overflow:visible}
+.g-lightbox::backdrop{background:#241610b8}.g-lightbox img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 80px);object-fit:contain}.g-lightbox button{position:absolute;right:6px;top:2px;width:42px;height:40px;border:0;background:none;font-size:26px}
 .info{padding:100px 40px 40px 36px}
 .info-in{position:sticky;top:20px}
 .vendor{font-size:12px;color:#6b6358;margin-bottom:14px}
@@ -167,7 +179,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media(max-width:900px){
 .announce{padding:0 10px}
 .product{grid-template-columns:minmax(0,1fr)}.info{min-width:0}.ing{grid-template-columns:1fr}.ing .c h3{max-width:55%}.ba h2{font-size:28px}.info{padding:30px 18px}.hdr{height:60px;padding:0 14px}.hdr nav{display:none}.logo{font-size:26px}
-.gallery .g{aspect-ratio:1/1.1}
+.gallery{margin:60px 0 0}.gthumbs{gap:4px}.gcontrols{gap:5px;margin-top:8px}.gnav,.gzoom{background:#fff}.gzoom{right:6px}
 .bacard{grid-template-columns:1fr}.bacard .ph{grid-column:auto}
 .car .q,.car .v{width:76vw}.jg{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr}.sec{padding:40px 16px}
 .fgrid{gap:22px 24px}.fgrid div:not(.h6){width:135px}.badges{grid-template-columns:repeat(4,1fr)}
@@ -181,7 +193,20 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 <main>
 <section class="product">
- <div class="gallery" id="gal"></div>
+ <section class="gallery" id="gal" aria-label="Galerie Collagène Rejuva" aria-roledescription="carrousel">
+  <div class="gstage">
+   <button class="gopen" type="button" aria-label="Agrandir : Flacon de Collagène Rejuva">
+    <img id="gimage" src="rejuva-179-flacon.webp" alt="Flacon de Collagène Rejuva" width="1156" height="1361" fetchpriority="high" draggable="false">
+    <span class="gzoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7.5 10h5M10 7.5v5"/></svg></span>
+   </button>
+  </div>
+  <div class="gcontrols">
+   <button class="gnav gprev" type="button" aria-label="Image précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button>
+   <div class="gthumbs" role="group" aria-label="Sélection de l’image"></div>
+   <button class="gnav gnext" type="button" aria-label="Image suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button>
+  </div>
+  <span class="gsr" id="gstatus" aria-live="polite" aria-atomic="true"></span>
+ </section>
  <div class="info"><div class="info-in">
   <div class="vendor">DERMONUTRITION · SCIENCE FRANÇAISE · BEAUTÉ RÉGÉNÉRATIVE</div>
   <h1>Peau, Ongles &amp; Cheveux - Collagène Rejuva</h1>
@@ -306,6 +331,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 </section>
 </main>
 
+<dialog class="g-lightbox" id="g-lightbox" aria-label="Image agrandie"><button type="button" aria-label="Fermer l’image">×</button><img alt=""></dialog>
 <div class="modal" id="modal"><div class="box"><button class="x" type="button" aria-label="Fermer">×</button><div id="mbody"></div></div></div>
 <div class="toast" id="toast"></div>
 
@@ -313,9 +339,59 @@ button{font:inherit;color:inherit;cursor:pointer}
 const $=s=>document.querySelector(s);
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2200)};
 /* gallery */
-const gnames=['Photo principale (flacon, visage)','Endogencollag','Bénéfices cheveux','Bénéfices peau','Visuel 5','Visuel 6','Remplace 8+ compléments','Résultats beauté visibles (timeline)','Prescrit par les dermatologues','Visuel 10','Visuel 11'];
-$('#gal').innerHTML=gnames.map((n,i)=>`<div class="g ph${i==0?' main':''}" data-i="${i}">Image ${i+1}<br>${n}<span class="zoom">+</span></div>`).join('');
-$('#gal').addEventListener('click',e=>{const g=e.target.closest('.g');if(!g)return;openM(`<div class="ph" style="height:420px">${g.innerText.replace('+','')}</div>`)});
+{
+ const slides=[
+  ['rejuva-179-flacon.webp','Flacon de Collagène Rejuva'],
+  ['rejuva-179-resultats.webp','Résultats beauté visibles'],
+  ['rejuva-179-formule.webp','Présentation de la formule Rejuva'],
+  ['rejuva-179-peau.webp','Régénération de la peau'],
+  ['rejuva-179-cheveux.webp','Régénération des cheveux'],
+ ];
+ const gallery=$('#gal'), stage=gallery.querySelector('.gstage'), photo=$('#gimage');
+ const thumbs=gallery.querySelector('.gthumbs'), open=gallery.querySelector('.gopen');
+ const dialog=$('#g-lightbox'), enlarged=dialog.querySelector('img');
+ let current=0, touchStart=null, lastSwipe=-Infinity;
+ const buttons=slides.map(([url,title],i)=>{
+  const button=document.createElement('button'); button.type='button';
+  button.setAttribute('aria-label',`${i+1}. ${title}`);
+  const thumb=new Image(); thumb.src=url; thumb.alt=''; thumb.decoding='async'; thumb.draggable=false;
+  button.append(thumb); thumbs.append(button);
+  button.addEventListener('click',()=>show(i)); return button;
+ });
+ function show(i){
+  current=(i+slides.length)%slides.length;
+  const [url,title]=slides[current];
+  photo.alt=title;
+  if(photo.getAttribute('src')!==url) photo.src=url;
+  open.setAttribute('aria-label',`Agrandir : ${title}`);
+  buttons.forEach((button,k)=>{if(k===current)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current')});
+  $('#gstatus').textContent=`${current+1} sur ${slides.length} : ${title}`;
+ }
+ gallery.querySelector('.gprev').addEventListener('click',()=>show(current-1));
+ gallery.querySelector('.gnext').addEventListener('click',()=>show(current+1));
+ gallery.addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  e.preventDefault();
+  show(e.key==='Home'?0:e.key==='End'?slides.length-1:current+(e.key==='ArrowRight'?1:-1));
+  if(thumbs.contains(e.target)) buttons[current].focus();
+ });
+ stage.addEventListener('pointerdown',e=>{
+  if(e.isPrimary&&e.pointerType==='touch'&&!e.target.closest('.gnav'))touchStart={x:e.clientX,y:e.clientY,id:e.pointerId};
+ });
+ stage.addEventListener('pointercancel',()=>{touchStart=null});
+ stage.addEventListener('pointerup',e=>{
+  if(!touchStart||touchStart.id!==e.pointerId)return;
+  const dx=e.clientX-touchStart.x,dy=e.clientY-touchStart.y; touchStart=null;
+  if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.25){lastSwipe=performance.now();show(current+(dx<0?1:-1))}
+ });
+ open.addEventListener('click',e=>{
+  if(e.detail>0&&performance.now()-lastSwipe<320)return;
+  const [url,title]=slides[current]; enlarged.src=url; enlarged.alt=title; dialog.showModal();
+ });
+ dialog.querySelector('button').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+ show(0);
+}
 /* modal */
 function openM(h){$('#mbody').innerHTML=h;$('#modal').classList.add('on')}
 $('#modal').addEventListener('click',e=>{if(e.target.id=='modal'||e.target.classList.contains('x'))$('#modal').classList.remove('on')});
